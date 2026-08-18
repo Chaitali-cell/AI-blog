@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Agentic AI | NeuronNest</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="../style.css" />
+  </head>
+  <body>
+    <div class="cursor"></div>
+    <div class="page-shell">
+      <header class="site-header">
+        <a href="../index.html" class="brand" aria-label="NeuronNest home">
+          <span class="brand-mark">N</span>
+          <span>NeuronNest</span>
+        </a>
+
+        <nav class="main-nav" aria-label="Main navigation">
+          <a href="../index.html#features">Features</a>
+          <a href="../index.html#blogs">Blogs</a>
+          <a href="../index.html#insights">Insights</a>
+        </nav>
+
+        <a class="btn btn-primary" href="../index.html#blogs">Back to blogs</a>
+      </header>
+
+      <main class="article-page">
+        <section class="article-hero">
+          <p class="eyebrow">Agentic AI</p>
+          <h1>How autonomous agents are changing product design</h1>
+          <div class="article-meta">
+            <span>June 18, 2026</span>
+            <span>7 minute read</span>
+            <span>Product strategy</span>
+          </div>
+          <p>
+            Agentic AI moves beyond simple prompts and single-turn responses. It introduces systems that can plan, use tools, monitor outcomes, and keep adapting as the task evolves.
+          </p>
+        </section>
+
+        <div class="article-layout">
+          <article class="article-content">
+            <img src="../images/agentic-ai.svg" alt="Agentic AI concept illustration" />
+
+            <h2>What makes an AI system “agentic”?</h2>
+            <p>
+              The core shift is autonomy. Rather than asking a model to answer a single question, agentic systems break work into goals, explore context, trigger tools, and respond to changes in real time.
+            </p>
+            <p>
+              This has major implications for product teams. AI products can now coordinate research, draft actions, pull data, trigger workflows, and refine outputs before returning a result. In effect, the model acts less like a chatbot and more like a teammate.
+            </p>
+
+            <h2>Why the architecture matters</h2>
+            <p>
+              Not every workflow needs a fully autonomous agent. The most effective implementations pair narrow reasoning with clear boundaries. Tools have to be carefully scoped, memory has to be intentional, and evaluation loops have to be real.
+            </p>
+            <ul>
+              <li>Set explicit goals and context windows for each task.</li>
+              <li>Use tool calling for structured actions, not open-ended exploration.</li>
+              <li>Design a feedback layer so the system can recover from bad decisions.</li>
+              <li>Track success metrics beyond latency and token usage.</li>
+            </ul>
+
+            <h2>Where teams are seeing ROI</h2>
+            <p>
+              Product builders are applying agentic patterns in operations, internal copilots, research assistants, customer support augmentation, and software engineering workflows. The common thread is that the system can take initiative, not just respond to requests.
+            </p>
+            <p>
+              The winners are not the teams with the biggest prompts. They are the teams with the strongest architecture: controlled tool access, observability, evaluation pipelines, and human checkpoints.
+            </p>
+          </article>
+
+          <aside class="article-sidebar">
+            <h3>Explore more</h3>
+            <ul class="sidebar-list">
+              <li><a href="mcp-server.html">MCP Server</a></li>
+              <li><a href="langgraph.html">LangGraph</a></li>
+              <li><a href="langchain.html">LangChain</a></li>
+            </ul>
+          </aside>
+        </div>
+      </main>
+    </div>
+
+    <script>
+      const cursor = document.querySelector('.cursor');
+      document.addEventListener('pointermove', (event) => {
+        cursor.style.transform = `translate(${event.clientX}px, ${event.clientY}px)`;
+      });
+      document.querySelectorAll('a, button').forEach((element) => {
+        element.addEventListener('mouseenter', () => cursor.classList.add('active'));
+        element.addEventListener('mouseleave', () => cursor.classList.remove('active'));
+      });
+    </script>
+  </body>
+</html>

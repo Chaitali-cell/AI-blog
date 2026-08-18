@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>LangGraph | NeuronNest</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="../style.css" />
+  </head>
+  <body>
+    <div class="cursor"></div>
+    <div class="page-shell">
+      <header class="site-header">
+        <a href="../index.html" class="brand" aria-label="NeuronNest home">
+          <span class="brand-mark">N</span>
+          <span>NeuronNest</span>
+        </a>
+
+        <nav class="main-nav" aria-label="Main navigation">
+          <a href="../index.html#features">Features</a>
+          <a href="../index.html#blogs">Blogs</a>
+          <a href="../index.html#insights">Insights</a>
+        </nav>
+
+        <a class="btn btn-primary" href="../index.html#blogs">Back to blogs</a>
+      </header>
+
+      <main class="article-page">
+        <section class="article-hero">
+          <p class="eyebrow">LangGraph</p>
+          <h1>Designing resilient AI workflows with LangGraph</h1>
+          <div class="article-meta">
+            <span>June 11, 2026</span>
+            <span>7 minute read</span>
+            <span>Workflow design</span>
+          </div>
+          <p>
+            LangGraph helps teams model AI flows as graphs rather than nested prompts. That makes it easier to manage state, branching, retries, and human oversight.
+          </p>
+        </section>
+
+        <div class="article-layout">
+          <article class="article-content">
+            <img src="../images/langgraph.svg" alt="LangGraph workflow illustration" />
+
+            <h2>Why graphs are a better model for AI workflows</h2>
+            <p>
+              A simple chain works for short tasks, but production workflows need branching. They need loops, tool retries, and cross-step memory. A graph gives the system a map of states, transitions, and failure paths.
+            </p>
+            <p>
+              With LangGraph, teams can describe a workflow like a state machine, where each node represents a step and each edge represents a decision path. That level of clarity makes it much easier to debug and monitor.
+            </p>
+
+            <h2>Patterns that make systems robust</h2>
+            <p>
+              Real AI systems need graceful recovery. When a retrieval step fails, when a tool call times out, or when a decision path loops unexpectedly, the workflow has to recover in a deliberate way.
+            </p>
+            <ul>
+              <li>Use deterministic control flow for high-risk steps.</li>
+              <li>Model retries and fallback paths intentionally.</li>
+              <li>Create state snapshots for better debugging and replay.</li>
+              <li>Introduce human approval points for sensitive actions.</li>
+            </ul>
+
+            <h2>From experimentation to operations</h2>
+            <p>
+              One of the benefits of LangGraph is that it helps teams move from experimentation to operational reliability. The same workflow can be observed, tuned, and evolved without rewriting the whole system from scratch.
+            </p>
+            <p>
+              This makes it a strong fit for AI teams that want more structure without losing flexibility.
+            </p>
+          </article>
+
+          <aside class="article-sidebar">
+            <h3>Explore more</h3>
+            <ul class="sidebar-list">
+              <li><a href="agentic-ai.html">Agentic AI</a></li>
+              <li><a href="mcp-server.html">MCP Server</a></li>
+              <li><a href="langchain.html">LangChain</a></li>
+            </ul>
+          </aside>
+        </div>
+      </main>
+    </div>
+
+    <script>
+      const cursor = document.querySelector('.cursor');
+      document.addEventListener('pointermove', (event) => {
+        cursor.style.transform = `translate(${event.clientX}px, ${event.clientY}px)`;
+      });
+      document.querySelectorAll('a, button').forEach((element) => {
+        element.addEventListener('mouseenter', () => cursor.classList.add('active'));
+        element.addEventListener('mouseleave', () => cursor.classList.remove('active'));
+      });
+    </script>
+  </body>
+</html>
